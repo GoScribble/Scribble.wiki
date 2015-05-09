@@ -8,5 +8,6 @@ Publisher::all()->create(
         "post_title"    => "Hello World!",
         "post_content"  => "I just posted across all my sites, easy."
     ]);
+```
 
 When Scribble pushes a new post out it takes care in the way it processes the entry, there's no hack jobs here Scribble doesn't just throw the blog post into the database and hope for the best it takes care and enters the data in the way that keeps the platform happy, ensuring all hooks, callbacks and events work as they should.
