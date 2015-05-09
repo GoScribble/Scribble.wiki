@@ -14,3 +14,5 @@ Next you need to download and configure the Bridge API for the provider you are 
 [phpBB](https://github.com/GoScribble/phpBB-Bridge)
 
 Follow the instructions in the Bridge's repo.
+
+Finally, rename the Scribble Config/config.example.php to Config/config.php and fill in the settings for the providers you wish to use, ensuring that each nickname is unique.
